@@ -1,0 +1,150 @@
+<resources>
+    <string name="app_name">LEITE GESTOR</string>
+    <string name="app_name_short">Leite Gestor</string>
+
+    <!-- General -->
+    <string name="save">Salvar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Excluir</string>
+    <string name="edit">Editar</string>
+    <string name="add">Adicionar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="back">Voltar</string>
+    <string name="next">Próximo</string>
+    <string name="done">Concluído</string>
+    <string name="search">Buscar</string>
+    <string name="filter">Filtrar</string>
+    <string name="loading">Carregando…</string>
+    <string name="no_data">Nenhum dado disponível</string>
+    <string name="error_generic">Ocorreu um erro inesperado</string>
+    <string name="retry">Tentar novamente</string>
+
+    <!-- Property -->
+    <string name="property_name">Nome da Propriedade</string>
+    <string name="producer_name">Nome do Produtor</string>
+    <string name="cpf_cnpj">CPF/CNPJ</string>
+    <string name="municipality">Município</string>
+    <string name="state">Estado</string>
+    <string name="total_area">Área Total (ha)</string>
+    <string name="dairy_area">Área Leiteira (ha)</string>
+    <string name="production_system">Sistema de Produção</string>
+    <string name="milking_type">Tipo de Ordenha</string>
+    <string name="daily_milking_count">Ordenhas por Dia</string>
+    <string name="tracking_start_date">Data Início Acompanhamento</string>
+    <string name="notes">Observações</string>
+    <string name="property_created">Propriedade cadastrada com sucesso</string>
+    <string name="property_updated">Propriedade atualizada com sucesso</string>
+    <string name="property_deleted">Propriedade excluída com sucesso</string>
+    <string name="property_archived">Propriedade arquivada</string>
+    <string name="property_unarchived">Propriedade desarquivada</string>
+    <string name="confirm_delete_property">Tem certeza que deseja excluir esta propriedade? Todos os dados associados serão removidos.</string>
+
+    <!-- Dashboard -->
+    <string name="today_production">Produção Hoje</string>
+    <string name="month_production">Produção do Mês</string>
+    <string name="avg_per_cow">Média por Vaca</string>
+    <string name="lactating_cows">Vacas em Lactação</string>
+    <string name="total_animals">Total de Animais</string>
+    <string name="month_revenue">Receita do Mês</string>
+    <string name="month_expenses">Despesas do Mês</string>
+    <string name="gross_margin">Margem Bruta</string>
+    <string name="cost_per_liter">Custo por Litro</string>
+    <string name="economic_result">Resultado Econômico</string>
+    <string name="pregnancy_rate">Taxa de Prenhez</string>
+
+    <!-- Production -->
+    <string name="production_record">Lançamento de Produção</string>
+    <string name="morning_milking">Ordenha Manhã</string>
+    <string name="afternoon_milking">Ordenha Tarde</string>
+    <string name="other_milkings">Outras Ordenhas</string>
+    <string name="total_production">Produção Total</string>
+    <string name="commercialized_liters">Leite Comercializado</string>
+    <string name="internal_use_liters">Uso Interno</string>
+    <string name="discarded_liters">Leite Descartado</string>
+    <string name="cows_milked">Vacas Ordenhadas</string>
+
+    <!-- Animal -->
+    <string name="animal_identification">Identificação</string>
+    <string name="animal_name">Nome</string>
+    <string name="animal_registration">Registro</string>
+    <string name="animal_ear_tag">Brinco</string>
+    <string name="animal_breed">Raça</string>
+    <string name="animal_blood_grade">Grau de Sangue</string>
+    <string name="animal_birth_date">Data Nascimento</string>
+    <string name="animal_sex">Sexo</string>
+    <string name="animal_sire">Pai</string>
+    <string name="animal_dam">Mãe</string>
+    <string name="animal_origin">Origem</string>
+    <string name="animal_category">Categoria</string>
+    <string name="animal_status">Situação</string>
+
+    <!-- Financial -->
+    <string name="financial_transaction">Lançamento Financeiro</string>
+    <string name="transaction_date">Data</string>
+    <string name="transaction_type">Tipo</string>
+    <string name="transaction_category">Categoria</string>
+    <string name="transaction_description">Descrição</string>
+    <string name="transaction_quantity">Quantidade</string>
+    <string name="transaction_unit">Unidade</string>
+    <string name="transaction_unit_value">Valor Unitário</string>
+    <string name="transaction_total_value">Valor Total</string>
+    <string name="transaction_counterpart">Comprador/Fornecedor</string>
+    <string name="transaction_payment_method">Forma Pagamento</string>
+    <string name="transaction_status">Situação</string>
+    <string name="revenue">Receita</string>
+    <string name="expense">Despesa</string>
+    <string name="investment">Investimento</string>
+
+    <!-- Reproduction -->
+    <string name="reproduction_event">Evento Reprodutivo</string>
+    <string name="event_date">Data do Evento</string>
+    <string name="event_type">Tipo de Evento</string>
+    <string name="sire_identifier">Touro/Sêmen</string>
+    <string name="protocol">Protocolo</string>
+    <string name="pregnancy_result">Resultado</string>
+    <string name="responsible">Responsável</string>
+
+    <!-- Health -->
+    <string name="health_event">Evento Sanitário</string>
+    <string name="product_used">Produto Utilizado</string>
+    <string name="withdrawal_days">Dias Carência</string>
+    <string name="withdrawal_end_date">Fim Carência</string>
+
+    <!-- Feeding -->
+    <string name="feed_name">Nome do Alimento</string>
+    <string name="feed_category">Categoria</string>
+    <string name="feed_unit">Unidade</string>
+    <string name="dry_matter">Matéria Seca (%)</string>
+    <string name="crude_protein">Proteína Bruta (%)</string>
+    <string name="ndt">NDT (%)</string>
+    <string name="ndf">FDN (%)</string>
+    <string name="price_per_unit">Preço por Unidade</string>
+    <string name="quantity_supplied">Quantidade Fornecida</string>
+    <string name="quantity_leftovers">Sobras</string>
+    <string name="animals_count">Animais Atendidos</string>
+
+    <!-- Reports -->
+    <string name="generate_report">Gerar Relatório</string>
+    <string name="export_pdf">Exportar PDF</string>
+    <string name="export_excel">Exportar Excel</string>
+    <string name="share_report">Compartilhar</string>
+
+    <!-- Backup -->
+    <string name="backup_title">Backup e Restauração</string>
+    <string name="create_backup">Criar Backup</string>
+    <string name="restore_backup">Restaurar Backup</string>
+    <string name="backup_created">Backup criado com sucesso</string>
+    <string name="backup_restored">Backup restaurado com sucesso</string>
+    <string name="confirm_restore">Esta ação substituirá todos os dados atuais. Continuar?</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configurações</string>
+    <string name="default_milk_price">Preço Referência Leite (R$/L)</string>
+    <string name="opportunity_capital_rate">Taxa Oportunidade Capital (% a.a.)</string>
+    <string name="opportunity_land_rate">Custo Oportunidade Terra (R$/ha/ano)</string>
+    <string name="family_labor_value">Valor Mão Obra Familiar (R$/mês)</string>
+    <string name="theme_mode">Tema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Escuro</string>
+    <string name="theme_system">Sistema</string>
+</resources>
